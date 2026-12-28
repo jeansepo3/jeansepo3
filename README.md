@@ -46,9 +46,9 @@
 
 | Project | What It Is | Stack & Focus |
 | :--- | :--- | :--- |
-| **[Kigai.app](https://kigai.app/)** | Customizable Y2K desktop-style personal planner OS built solo from scratch | `HTML/CSS/JS` • `Netlify` • `AI Workflows` ✨ |
-| **[Python Portfolio](https://github.com/jeansepo3/python-portfolio)** | Hands-on Python 3 scripts, logic exercises, and CLI mini-apps via Codedex | `Python 3` • `Control Flow` • `CLI` 🐍 |
 | **[Cloud & Zero-Touch Labs](https://github.com/jeansepo3/azure-labs)** | Hub-and-spoke Azure infra automation, Terraform IaC, and MDM provisioning | `Terraform` • `Azure` • `GitHub Actions` ☁️ |
+| **[Python Portfolio](https://github.com/jeansepo3/python-portfolio)** | Hands-on Python 3 scripts, logic exercises, and CLI mini-apps via Codedex | `Python 3` • `Control Flow` • `CLI` 🐍 |
+| **[Kigai.app](https://kigai.app/)** | Customizable Y2K desktop-style personal planner OS built solo from scratch | `HTML/CSS/JS` • `Netlify` • `AI Workflows` ✨ |
 
 <br/>
 
