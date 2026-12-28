@@ -13,7 +13,7 @@
 <a href="https://kigai.app/" target="_blank">
   <img src="https://img.shields.io/badge/%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
 </a>
-<a href="https://https://linkedin.com" target="_blank">
+<a href="https://linkedin.com" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Nygjevie_Rodriguez-00f0ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0d19" alt="LinkedIn" />
 </a>
 <a href="YOUR_APPLE_MUSIC_PLAYLIST_URL" target="_blank">
@@ -51,7 +51,7 @@
 | Project | What It Is | Stack & Focus |
 | :--- | :--- | :--- |
 | **[Kigai.app](https://kigai.app/)** | Customizable Y2K desktop-style personal planner OS built solo from scratch | `HTML/CSS/JS` • `Netlify` • `AI Workflows` ✨ |
-| **[Python Portfolio](https://https://github.com)** | Hands-on Python 3 scripts, logic exercises, and CLI mini-apps via Codedex | `Python 3` • `Control Flow` • `CLI` 🐍 |
+| **[Python Portfolio](https://github.com)** | Hands-on Python 3 scripts, logic exercises, and CLI mini-apps via Codedex | `Python 3` • `Control Flow` • `CLI` 🐍 |
 | **Cloud & Zero-Touch Labs** | Hub-and-spoke Azure infra automation, Terraform IaC, and MDM provisioning | `Terraform` • `Azure` • `GitHub Actions` ☁️ |
 
 <br/>
@@ -69,7 +69,7 @@
 <br/>
 
 <!-- 7. Reliable Neon Streak Card -->
-<img src="https://https://herokuapp.com?user=jeansepo3&hide_border=true&background=1A0D19&stroke=FF2A85&ring=FF2A85&fire=00F0FF&currStreakNum=F5EBD6&sideNums=F5EBD6&currStreakLabel=FF2A85&sideLabels=00F0FF&dates=9E5A63" height="165" alt="jeansepo3 Streak Stats" />
+<img src="https://herokuapp.com?user=jeansepo3&hide_border=true&background=1A0D19&stroke=FF2A85&ring=FF2A85&fire=00F0FF&currStreakNum=F5EBD6&sideNums=F5EBD6&currStreakLabel=FF2A85&sideLabels=00F0FF&dates=9E5A63" height="165" alt="jeansepo3 Streak Stats" />
 
 <br/><br/>
 
