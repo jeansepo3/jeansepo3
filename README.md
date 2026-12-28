@@ -1,21 +1,6 @@
 <div align="center">
 
-<!-- 1. Live Automated Pixel Studio -->
-<img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
-
-<!-- 2. Clean Kawaii CRT Caption -->
-<p>
-  <sub>
-    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
-  </sub>
-</p>
-
-<!-- 3. Neon Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b1629,50:ff2a85,100:00f0ff&height=3" width="100%" />
-
-<br/>
-
-<!-- 4. Highlighted Header Banner 1 -->
+<!-- 1. Highlighted Header Banner 1 -->
 <img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%9C%A6%20welcome%20to%20my%20digital%20studio%20%E2%9C%A6&fontSize=18&fontColor=ff2a85&fontAlignY=52" />
 
 <br/>
@@ -24,7 +9,7 @@
 
 <br/>
 
-<!-- 5. Socials & Curated Apple Music Playlist -->
+<!-- 2. Socials & Curated Apple Music Playlist -->
 <a href="https://kigai.app/" target="_blank">
   <img src="https://img.shields.io/badge/%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
 </a>
@@ -37,26 +22,29 @@
 
 <br/><br/>
 
-<!-- 6. Highlighted Header Banner 2 -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%99%A1%20cloud%2C%20infra%20%26%20dev%20stack%20%E2%99%A1&fontSize=18&fontColor=00f0ff&fontAlignY=52" />
+<!-- 3. Highlighted Header Banner 2 (Fixed URL encoding) -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%99%A1%20cloud%20%2B%20infra%20%2B%20dev%20stack%20%E2%99%A1&fontSize=18&fontColor=00f0ff&fontAlignY=52" />
 
 <br/>
 
+<!-- Row 1: Cloud & IaC -->
 <img src="https://img.shields.io/badge/Microsoft_Azure-1a0d19?style=for-the-badge&logo=microsoftazure&logoColor=00f0ff" alt="Azure" />
 <img src="https://img.shields.io/badge/AWS-1a0d19?style=for-the-badge&logo=amazonaws&logoColor=ffb800" alt="AWS" />
 <img src="https://img.shields.io/badge/Terraform-1a0d19?style=for-the-badge&logo=terraform&logoColor=9b5de5" alt="Terraform" />
-<img src="https://img.shields.io/badge/Python-1a0d19?style=for-the-badge&logo=python&logoColor=ffb800" alt="Python" />
-<img src="https://img.shields.io/badge/PowerShell-1a0d19?style=for-the-badge&logo=powershell&logoColor=00f0ff" alt="PowerShell" />
 <img src="https://img.shields.io/badge/GitHub_Actions-1a0d19?style=for-the-badge&logo=githubactions&logoColor=ff2a85" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Linux-1a0d19?style=for-the-badge&logo=linux&logoColor=ffb800" alt="Linux" />
+<img src="https://img.shields.io/badge/Ubuntu_Linux-1a0d19?style=for-the-badge&logo=ubuntu&logoColor=ffb800" alt="Linux" />
+<br/>
+
+<img src="https://img.shields.io/badge/Python_3-1a0d19?style=for-the-badge&logo=python&logoColor=ffb800" alt="Python" />
+<img src="https://img.shields.io/badge/PowerShell-1a0d19?style=for-the-badge&logo=powershell&logoColor=00f0ff" alt="PowerShell" />
 <img src="https://img.shields.io/badge/Okta-1a0d19?style=for-the-badge&logo=okta&logoColor=00f0ff" alt="Okta" />
 <img src="https://img.shields.io/badge/Jamf-1a0d19?style=for-the-badge&logo=jamf&logoColor=ff2a85" alt="Jamf" />
 <img src="https://img.shields.io/badge/Claude_AI-1a0d19?style=for-the-badge&logo=anthropic&logoColor=ffb800" alt="Claude" />
 
 <br/><br/>
 
-<!-- 7. Highlighted Header Banner 3 -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%F0%9F%8E%B8%20featured%20builds%20%26%20labs%20%E2%9C%A6&fontSize=18&fontColor=ffb800&fontAlignY=52" />
+<!-- 4. Highlighted Header Banner 3 -->
+<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%9C%A6%20featured%20builds%20%2B%20labs%20%E2%9C%A6&fontSize=18&fontColor=ffb800&fontAlignY=52" />
 
 <br/>
 
@@ -68,13 +56,24 @@
 
 <br/>
 
-<!-- 8. Matching Neon GitHub Stats Cards -->
-<img src="https://github-readme-stats.vercel.app/api?username=jeansepo3&show_icons=true&hide_border=true&bg_color=1a0d19&title_color=ff2a85&icon_color=00f0ff&text_color=f5ebd6" height="160" alt="jeansepo3 GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeansepo3&layout=compact&hide_border=true&bg_color=1a0d19&title_color=ff2a85&text_color=f5ebd6" height="160" alt="Top Languages" />
+<!-- 5. Live Automated Pixel Studio -->
+<img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
+
+<!-- 6. Clean Kawaii CRT Caption -->
+<p>
+  <sub>
+    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+  </sub>
+</p>
+
+<br/>
+
+<!-- 7. Reliable Neon Streak Card -->
+<img src="https://https://herokuapp.com?user=jeansepo3&hide_border=true&background=1A0D19&stroke=FF2A85&ring=FF2A85&fire=00F0FF&currStreakNum=F5EBD6&sideNums=F5EBD6&currStreakLabel=FF2A85&sideLabels=00F0FF&dates=9E5A63" height="165" alt="jeansepo3 Streak Stats" />
 
 <br/><br/>
 
-<!-- 9. Footer Wave Banner -->
+<!-- 8. Footer Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0d19,50:ff2a85,100:00f0ff&height=90&section=footer" width="100%" />
 
 </div>
