@@ -1,30 +1,80 @@
 <div align="center">
-  <img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
-</div>
-<p align="center">
-</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/nygjevie-rodriguez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://kigai.app"><img src="https://img.shields.io/badge/Kigai.app-FF6FB5?style=for-the-badge&logo=netlify&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Pronouns-She%2FHer-7B61FF?style=for-the-badge" />
-</p>
-💼 About
-IT professional focused on identity, device management and automation. Led IT new hire onboarding at DoorDash. Now building toward cloud engineering.
-🔭 Working on
-Kigai: web app built with AI assisted development, deployed on Netlify
-Azure hands on labs
-Terraform / Infrastructure as Code
-🧰 Toolkit
+
+<!-- 1. Live Automated Pixel Studio -->
+<img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
+
+<!-- 2. Clean Kawaii CRT Caption -->
 <p>
-<img src="https://img.shields.io/badge/Okta-007DC1?style=flat-square&logo=okta&logoColor=white" />
-<img src="https://img.shields.io/badge/Jamf-414042?style=flat-square&logo=jamf&logoColor=white" />
-<img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <sub>
+    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+  </sub>
 </p>
-💬 Ask me about
-IT onboarding · Okta · Jamf · AI in IT ops
+
+<!-- 3. Neon Gradient Divider -->
+<img src="https:https://vercel.app?type=rect&color=0:2b1629,50:ff2a85,100:00f0ff&height=3" width="100%" />
+
+<br/>
+
+<!-- 4. Highlighted Header Banner 1 -->
+<img src="https:https://vercel.app?type=soft&color=1a0d19&height=42&section=header&text=%E2%9C%A6%20welcome%20to%20my%20digital%20studio%20%E2%9C%A6&fontSize=18&fontColor=ff2a85&fontAlignY=52" />
+
+<br/>
+
+`sf bay area` • `cloud & systems engineering` • `ai tooling` • `80s tokyo pop & alt-rock` (｡•̀ᴗ-)✧
+
+<br/>
+
+<!-- 5. Socials & Curated Apple Music Playlist -->
+<a href="https:https://kigai.app" target="_blank">
+  <img src="https:https://shields.io%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
+</a>
+<a href="https:https://linkedin.com" target="_blank">
+  <img src="https:https://shields.ioLinkedIn-Nygjevie_Rodriguez-00f0ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0d19" alt="LinkedIn" />
+</a>
+<a href="YOUR_APPLE_MUSIC_PLAYLIST_URL" target="_blank">
+  <img src="https:https://shields.io%E2%96%B6_ON_ROTATION-80s_Tokyo_Pop_%26_Alt--Rock-ffb800?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=1a0d19" alt="Apple Music Playlist" />
+</a>
+
+<br/><br/>
+
+<!-- 6. Highlighted Header Banner 2 -->
+<img src="https:https://vercel.app?type=soft&color=1a0d19&height=42&section=header&text=%E2%99%A1%20cloud%2C%20infra%20%26%20dev%20stack%20%E2%99%A1&fontSize=18&fontColor=00f0ff&fontAlignY=52" />
+
+<br/>
+
+<img src="https:https://shields.ioMicrosoft_Azure-1a0d19?style=for-the-badge&logo=microsoftazure&logoColor=00f0ff" alt="Azure" />
+<img src="https:https://shields.ioAWS-1a0d19?style=for-the-badge&logo=amazonaws&logoColor=ffb800" alt="AWS" />
+<img src="https:https://shields.ioTerraform-1a0d19?style=for-the-badge&logo=terraform&logoColor=9b5de5" alt="Terraform" />
+<img src="https:https://shields.ioPython-1a0d19?style=for-the-badge&logo=python&logoColor=ffb800" alt="Python" />
+<img src="https:https://shields.ioPowerShell-1a0d19?style=for-the-badge&logo=powershell&logoColor=00f0ff" alt="PowerShell" />
+<img src="https:https://shields.ioGitHub_Actions-1a0d19?style=for-the-badge&logo=githubactions&logoColor=ff2a85" alt="GitHub Actions" />
+<img src="https:https://shields.ioLinux-1a0d19?style=for-the-badge&logo=linux&logoColor=ffb800" alt="Linux" />
+<img src="https:https://shields.ioOkta-1a0d19?style=for-the-badge&logo=okta&logoColor=00f0ff" alt="Okta" />
+<img src="https:https://shields.ioJamf-1a0d19?style=for-the-badge&logo=jamf&logoColor=ff2a85" alt="Jamf" />
+<img src="https:https://shields.ioClaude_AI-1a0d19?style=for-the-badge&logo=anthropic&logoColor=ffb800" alt="Claude" />
+
+<br/><br/>
+
+<!-- 7. Highlighted Header Banner 3 -->
+<img src="https:https://vercel.app?type=soft&color=1a0d19&height=42&section=header&text=%F0%9F%8E%B8%20featured%20builds%20%26%20labs%20%E2%9C%A6&fontSize=18&fontColor=ffb800&fontAlignY=52" />
+
+<br/>
+
+| Project | What It Is | Stack & Focus |
+| :--- | :--- | :--- |
+| **[Kigai.app](https:https://kigai.app)** | Customizable Y2K desktop-style personal planner OS built solo from scratch | `HTML/CSS/JS` • `Netlify` • `AI Workflows` ✨ |
+| **[Python Portfolio](https:https://github.com)** | Hands-on Python 3 scripts, logic exercises, and CLI mini-apps via Codedex | `Python 3` • `Control Flow` • `CLI` 🐍 |
+| **Cloud & Zero-Touch Labs** | Hub-and-spoke Azure infra automation, Terraform IaC, and MDM provisioning | `Terraform` • `Azure` • `GitHub Actions` ☁️ |
+
+<br/>
+
+<!-- 8. Matching Neon GitHub Stats Cards -->
+<img src="https:https://vercel.app?username=jeansepo3&show_icons=true&hide_border=true&bg_color=1a0d19&title_color=ff2a85&icon_color=00f0ff&text_color=f5ebd6" height="160" alt="jeansepo3 GitHub Stats" />
+<img src="https:https://vercel.app/top-langs/?username=jeansepo3&layout=compact&hide_border=true&bg_color=1a0d19&title_color=ff2a85&text_color=f5ebd6" height="160" alt="Top Languages" />
+
+<br/><br/>
+
+<!-- 9. Footer Wave Banner -->
+<img src="https:https://vercel.app?type=waving&color=0:1a0d19,50:ff2a85,100:00f0ff&height=90&section=footer" width="100%" />
+
+</div>
