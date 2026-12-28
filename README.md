@@ -1,7 +1,7 @@
-README
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6FB5,100:7B61FF&height=170&section=header&text=Hi, I'm Jevie&fontSize=46&fontColor=ffffff&fontAlignY=38" width="100%" />
+<div align="center">
+  <img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
+</div>
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6FB5&center=true&vCenter=true&width=600&lines=IT+Engineer+→+Cloud+Engineering;Okta+•+Jamf+•+Azure+•+Terraform;Automating+IT+with+AI" />
 </p>
 <p align="center">
 <a href="https://www.linkedin.com/in/nygjevie-rodriguez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -28,4 +28,3 @@ Terraform / Infrastructure as Code
 </p>
 💬 Ask me about
 IT onboarding · Okta · Jamf · AI in IT ops
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:FF6FB5&height=100&section=footer" width="100%" />
