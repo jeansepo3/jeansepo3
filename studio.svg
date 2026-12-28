@@ -32,6 +32,7 @@
   <rect x="44" y="44" width="224" height="196" fill="#5e2d56" />
   <rect x="52" y="52" width="208" height="180" fill="#0b0d26" />
 
+<!-- WEATHER_START -->
   <!-- Sky Stars & Sparkle -->
   <rect class="star-1" x="80" y="75" width="4" height="4" fill="#ffffff" />
   <rect class="star-2" x="140" y="68" width="4" height="4" fill="#ff7eb6" />
@@ -42,6 +43,7 @@
   <rect x="140" y="90" width="32" height="4" fill="#ff4d8d" />
   <rect x="154" y="76" width="4" height="32" fill="#ff4d8d" />
   <rect x="154" y="90" width="4" height="4" fill="#ffffff" />
+  <!-- WEATHER_END -->
 
   <!-- Tokyo Skyscrapers -->
   <rect x="60" y="140" width="36" height="92" fill="#141842" />
@@ -101,6 +103,7 @@
   <rect x="612" y="144" width="40" height="14" fill="#00c4cc" />
 
   <!-- Wall Shelf & Vinyl Records -->
+   <!-- BOOKS_START -->
   <rect x="684" y="118" width="84" height="8" fill="#7c444f" />
   <rect x="692" y="90" width="8" height="28" fill="#ff2a85" />
   <rect x="702" y="90" width="8" height="28" fill="#00f0ff" />
@@ -108,6 +111,7 @@
   <rect x="722" y="90" width="8" height="28" fill="#9b5de5" />
   <rect x="738" y="100" width="24" height="18" fill="#f5ebd6" />
   <rect x="742" y="104" width="16" height="6" fill="#ff2a85" />
+  <!-- BOOKS_END -->
 
   <!-- Electric Guitar -->
   <rect x="724" y="185" width="8" height="85" fill="#d4a373" />
@@ -143,6 +147,7 @@
   </defs>
   <g clip-path="url(#screenClip)">
     <g class="terminal-scroll">
+      <!-- COMMITS_START -->
       <text x="368" y="156" fill="#00f0ff">$ whoami: JEVIE</text>
       <text x="368" y="168" fill="#ff2a85">&gt; pronouns: She/Her</text>
       <text x="368" y="180" fill="#ffb800">&gt; questions?: Ask me anything!</text>
@@ -153,6 +158,7 @@
       <text x="368" y="240" fill="#ff2a85">&gt; vibe: chill</text>
       <text x="368" y="252" fill="#ffb800">&gt; fav emoji: o.O</text>
       <text x="368" y="264" fill="#a8ff60">$ git status: clean</text>
+      <!-- COMMITS_END -->
     </g>
   </g>
 
