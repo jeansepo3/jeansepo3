@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- 1. Highlighted Header Banner 1 -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%9C%A6%20welcome%20to%20my%20digital%20studio%20%E2%9C%A6&fontSize=18&fontColor=ff2a85&fontAlignY=52" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%9C%A6%20Hi,%20i'm%20Jevie!%20Welcome%20to%20my%20digital%20studio%20%E2%9C%A6&fontSize=18&fontColor=ff2a85&fontAlignY=52" />
 
 <br/>
 
-`sf bay area` • `cloud & systems engineering` • `ai tooling` • `80s tokyo pop & alt-rock` (｡•̀ᴗ-)✧
+`sf bay area` • `cloud & systems engineering` • `ai tooling` • `IT Support Engineer` (｡•̀ᴗ-)✧
 
 <br/>
 
@@ -14,10 +14,10 @@
   <img src="https://img.shields.io/badge/%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
 </a>
 <a href="https://linkedin.com" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Nygjevie_Rodriguez-00f0ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0d19" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Nygjevie_Rodriguez-ff2a85?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0d19" alt="LinkedIn" />
 </a>
 <a href="YOUR_APPLE_MUSIC_PLAYLIST_URL" target="_blank">
-  <img src="https://img.shields.io/badge/%E2%96%B6_ON_ROTATION-80s_Tokyo_Pop_%26_Alt--Rock-ffb800?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=1a0d19" alt="Apple Music Playlist" />
+  <img src="https://img.shields.io/badge/%E2%96%B6_ON_ROTATION-80s_Tokyo_Pop_%26_Alt--Rock-ff2a85?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=1a0d19" alt="Apple Music Playlist" />
 </a>
 
 <br/><br/>
@@ -61,18 +61,9 @@
 
 <!-- 6. Clean Kawaii CRT Caption -->
 <p>
-  <sub>
-    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
-  </sub>
+  <b>✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧</b>
 </p>
-
-<br/>
-
-<!-- 7. Reliable Neon Streak Card -->
-<img src="https://herokuapp.com?user=jeansepo3&hide_border=true&background=1A0D19&stroke=FF2A85&ring=FF2A85&fire=00F0FF&currStreakNum=F5EBD6&sideNums=F5EBD6&currStreakLabel=FF2A85&sideLabels=00F0FF&dates=9E5A63" height="165" alt="jeansepo3 Streak Stats" />
-
 <br/><br/>
-
 <!-- 8. Footer Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0d19,50:ff2a85,100:00f0ff&height=90&section=footer" width="100%" />
 
