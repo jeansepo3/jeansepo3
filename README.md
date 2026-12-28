@@ -1,10 +1,5 @@
 ## Hi there 👋
 
-
-**jeansepo3/jeansepo3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on:
  -Kigai: web app built with AI assisted development, deployed on Netlify
  -Azure hands on labs
