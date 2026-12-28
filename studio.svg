@@ -85,7 +85,7 @@
   <!-- Handle Banner on Wall: JEANSEPO3 -->
   <rect x="336" y="56" width="188" height="44" fill="#f5ebd6" />
   <rect x="340" y="60" width="180" height="36" fill="#1a0d19" />
-  <text x="430" y="84" text-anchor="middle" fill="#ff2a85" font-size="20" letter-spacing="2" class="pixel-font">JEANSEPO3</text>
+  <text x="430" y="84" text-anchor="middle" fill="#ff2a85" font-size="20" letter-spacing="2" class="pixel-font">JEVIE</text>
 
   <!-- Tokyo Pop Magazine Poster -->
   <rect x="568" y="48" width="88" height="116" fill="#f5ebd6" />
@@ -143,15 +143,15 @@
   </defs>
   <g clip-path="url(#screenClip)">
     <g class="terminal-scroll">
-      <text x="368" y="156" fill="#00f0ff">$ whoami: jeansepo3</text>
-      <text x="368" y="168" fill="#ff2a85">&gt; vibe: 80s tokyo pop</text>
-      <text x="368" y="180" fill="#ffb800">&gt; genre: alt-rock</text>
+      <text x="368" y="156" fill="#00f0ff">$ whoami: JEVIE</text>
+      <text x="368" y="168" fill="#ff2a85">&gt; pronouns: She/Her</text>
+      <text x="368" y="180" fill="#ffb800">&gt; questions?: Ask me anything!</text>
       <text x="368" y="192" fill="#a8ff60">$ git status: clean</text>
       <text x="368" y="204" fill="#00f0ff">♪ plastic_love.mp3</text>
       <text x="368" y="216" fill="#ff2a85">♪ stay_with_me.wav</text>
       <text x="368" y="228" fill="#00f0ff">$ whoami: jeansepo3</text>
-      <text x="368" y="240" fill="#ff2a85">&gt; vibe: 80s tokyo pop</text>
-      <text x="368" y="252" fill="#ffb800">&gt; genre: alt-rock</text>
+      <text x="368" y="240" fill="#ff2a85">&gt; vibe: chill</text>
+      <text x="368" y="252" fill="#ffb800">&gt; fav emoji: o.O</text>
       <text x="368" y="264" fill="#a8ff60">$ git status: clean</text>
     </g>
   </g>
