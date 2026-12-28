@@ -22,7 +22,7 @@
 
 <br/><br/>
 
-<!-- 3. Highlighted Header Banner 2 (Fixed URL encoding) -->
+<!-- 3. Highlighted Header Banner 2 -->
 <img src="https://capsule-render.vercel.app/api?type=soft&color=1a0d19&height=42&section=header&text=%E2%99%A1%20cloud%20%2B%20infra%20%2B%20dev%20stack%20%E2%99%A1&fontSize=18&fontColor=00f0ff&fontAlignY=52" />
 
 <br/>
