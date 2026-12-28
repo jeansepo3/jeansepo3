@@ -10,16 +10,12 @@
 <br/>
 
 <!-- 2. Socials & Curated Apple Music Playlist -->
-<a href="https://kigai.app/" target="_blank">
-  <img src="https://img.shields.io/badge/%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
-</a>
 <a href="https://linkedin.com" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Nygjevie_Rodriguez-ff2a85?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a0d19" alt="LinkedIn" />
 </a>
-<a href="YOUR_APPLE_MUSIC_PLAYLIST_URL" target="_blank">
-  <img src="https://img.shields.io/badge/%E2%96%B6_ON_ROTATION-80s_Tokyo_Pop_%26_Alt--Rock-ff2a85?style=for-the-badge&logo=applemusic&logoColor=white&labelColor=1a0d19" alt="Apple Music Playlist" />
+<a href="https://kigai.app/" target="_blank">
+  <img src="https://img.shields.io/badge/%E2%9C%A6_KIGAI.APP-Personal_Planner_OS-ff2a85?style=for-the-badge&labelColor=1a0d19" alt="Kigai.app" />
 </a>
-
 <br/><br/>
 
 <!-- 3. Highlighted Header Banner 2 -->
