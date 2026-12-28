@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" shape-rendering="crispEdges">
+  <style>
+    @keyframes scrollText {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-72px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+    .terminal-scroll {
+      animation: scrollText 8s linear infinite;
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+      font-size: 9px;
+    }
+    .star-1 { animation: twinkle 2.4s infinite ease-in-out; }
+    .star-2 { animation: twinkle 3.1s infinite ease-in-out 0.8s; }
+    .star-3 { animation: twinkle 1.9s infinite ease-in-out 1.4s; }
+    .pixel-font {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+    }
+  </style>
+
+  <!-- Background Wall & Floor -->
+  <rect width="800" height="420" fill="#2b1629" rx="16" />
+  <rect x="0" y="340" width="800" height="80" fill="#1a0d19" />
+  <rect x="0" y="332" width="800" height="8" fill="#4a2545" />
+
+  <!-- Window Frame (Tokyo Night Skyline) -->
+  <rect x="44" y="44" width="224" height="196" fill="#5e2d56" />
+  <rect x="52" y="52" width="208" height="180" fill="#0b0d26" />
+
+  <!-- Sky Stars & Sparkle -->
+  <rect class="star-1" x="80" y="75" width="4" height="4" fill="#ffffff" />
+  <rect class="star-2" x="140" y="68" width="4" height="4" fill="#ff7eb6" />
+  <rect class="star-3" x="220" y="82" width="4" height="4" fill="#00f0ff" />
+  <rect class="star-1" x="190" y="105" width="4" height="4" fill="#ffd166" />
+  <rect class="star-2" x="95" y="115" width="4" height="4" fill="#00f0ff" />
+  <rect x="152" y="88" width="8" height="8" fill="#ff9ebb" />
+  <rect x="140" y="90" width="32" height="4" fill="#ff4d8d" />
+  <rect x="154" y="76" width="4" height="32" fill="#ff4d8d" />
+  <rect x="154" y="90" width="4" height="4" fill="#ffffff" />
+
+  <!-- Tokyo Skyscrapers -->
+  <rect x="60" y="140" width="36" height="92" fill="#141842" />
+  <rect x="68" y="150" width="4" height="4" fill="#ffb800" />
+  <rect x="80" y="150" width="4" height="4" fill="#ff2a85" />
+  <rect x="68" y="164" width="4" height="4" fill="#00f0ff" />
+  <rect x="80" y="178" width="4" height="4" fill="#ffb800" />
+  <rect x="68" y="192" width="4" height="4" fill="#ffb800" />
+
+  <rect x="104" y="116" width="44" height="116" fill="#1b2054" />
+  <rect x="124" y="102" width="4" height="14" fill="#ff2a85" />
+  <rect x="112" y="128" width="6" height="4" fill="#00f0ff" />
+  <rect x="128" y="128" width="6" height="4" fill="#ffb800" />
+  <rect x="112" y="142" width="6" height="4" fill="#ff2a85" />
+  <rect x="128" y="156" width="6" height="4" fill="#00f0ff" />
+  <rect x="112" y="170" width="6" height="4" fill="#ffb800" />
+  <rect x="128" y="184" width="6" height="4" fill="#ff2a85" />
+
+  <rect x="156" y="148" width="40" height="84" fill="#141842" />
+  <rect x="164" y="158" width="4" height="4" fill="#ffb800" />
+  <rect x="180" y="158" width="4" height="4" fill="#00f0ff" />
+  <rect x="164" y="172" width="4" height="4" fill="#ff2a85" />
+  <rect x="180" y="186" width="4" height="4" fill="#ffb800" />
+
+  <rect x="204" y="128" width="48" height="104" fill="#1b2054" />
+  <rect x="212" y="140" width="6" height="4" fill="#ff2a85" />
+  <rect x="230" y="140" width="6" height="4" fill="#00f0ff" />
+  <rect x="212" y="156" width="6" height="4" fill="#ffb800" />
+  <rect x="230" y="172" width="6" height="4" fill="#ff2a85" />
+  <rect x="212" y="188" width="6" height="4" fill="#00f0ff" />
+
+  <!-- Window Frame & Pink Curtains -->
+  <rect x="154" y="52" width="4" height="180" fill="#5e2d56" />
+  <rect x="52" y="140" width="208" height="4" fill="#5e2d56" />
+  <rect x="40" y="40" width="24" height="206" fill="#d96b96" />
+  <rect x="48" y="40" width="8" height="206" fill="#f28cb3" />
+  <rect x="248" y="40" width="24" height="206" fill="#d96b96" />
+  <rect x="256" y="40" width="8" height="206" fill="#f28cb3" />
+  <rect x="32" y="36" width="248" height="6" fill="#ffb800" />
+
+  <!-- Handle Banner on Wall: JEANSEPO3 -->
+  <rect x="336" y="56" width="188" height="44" fill="#f5ebd6" />
+  <rect x="340" y="60" width="180" height="36" fill="#1a0d19" />
+  <text x="430" y="84" text-anchor="middle" fill="#ff2a85" font-size="20" letter-spacing="2" class="pixel-font">JEANSEPO3</text>
+
+  <!-- Tokyo Pop Magazine Poster -->
+  <rect x="568" y="48" width="88" height="116" fill="#f5ebd6" />
+  <rect x="572" y="52" width="80" height="12" fill="#ff2a85" />
+  <rect x="572" y="66" width="80" height="10" fill="#00c4cc" />
+  <rect x="576" y="80" width="72" height="58" fill="#1b2054" />
+  <rect x="598" y="92" width="28" height="32" fill="#111111" />
+  <rect x="604" y="98" width="16" height="18" fill="#ffd6ba" />
+  <rect x="594" y="100" width="8" height="12" fill="#ff2a85" />
+  <rect x="622" y="100" width="8" height="12" fill="#ff2a85" />
+  <rect x="596" y="90" width="32" height="4" fill="#ff2a85" />
+  <rect x="572" y="144" width="36" height="14" fill="#ffb800" />
+  <rect x="612" y="144" width="40" height="14" fill="#00c4cc" />
+
+  <!-- Wall Shelf & Vinyl Records -->
+  <rect x="684" y="118" width="84" height="8" fill="#7c444f" />
+  <rect x="692" y="90" width="8" height="28" fill="#ff2a85" />
+  <rect x="702" y="90" width="8" height="28" fill="#00f0ff" />
+  <rect x="712" y="90" width="8" height="28" fill="#ffb800" />
+  <rect x="722" y="90" width="8" height="28" fill="#9b5de5" />
+  <rect x="738" y="100" width="24" height="18" fill="#f5ebd6" />
+  <rect x="742" y="104" width="16" height="6" fill="#ff2a85" />
+
+  <!-- Electric Guitar -->
+  <rect x="724" y="185" width="8" height="85" fill="#d4a373" />
+  <rect x="722" y="175" width="12" height="14" fill="#ff2a85" />
+  <rect x="708" y="265" width="40" height="48" fill="#ff2a85" />
+  <rect x="704" y="275" width="48" height="32" fill="#ff2a85" />
+  <rect x="716" y="275" width="24" height="28" fill="#f5ebd6" />
+  <rect x="726" y="265" width="4" height="44" fill="#1a0d19" />
+  <rect x="712" y="313" width="4" height="27" fill="#555555" />
+  <rect x="740" y="313" width="4" height="27" fill="#555555" />
+
+  <!-- Desk & Chair -->
+  <rect x="240" y="236" width="380" height="14" fill="#9e5a63" />
+  <rect x="240" y="250" width="380" height="6" fill="#6e3b42" />
+  <rect x="260" y="256" width="16" height="84" fill="#6e3b42" />
+  <rect x="584" y="256" width="16" height="84" fill="#6e3b42" />
+  <rect x="396" y="256" width="68" height="12" fill="#3a243b" />
+  <rect x="424" y="268" width="12" height="58" fill="#555555" />
+  <rect x="400" y="326" width="60" height="8" fill="#555555" />
+
+  <!-- CRT Monitor -->
+  <rect x="348" y="128" width="164" height="96" fill="#e6dcc8" />
+  <rect x="352" y="132" width="156" height="88" fill="#cfc2a9" />
+  <rect x="360" y="140" width="140" height="72" fill="#0d1321" />
+  <rect x="408" y="224" width="44" height="8" fill="#b8aa90" />
+  <rect x="392" y="232" width="76" height="4" fill="#e6dcc8" />
+
+  <!-- Scrolling Text Inside Monitor -->
+  <defs>
+    <clipPath id="screenClip">
+      <rect x="364" y="144" width="132" height="64" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#screenClip)">
+    <g class="terminal-scroll">
+      <text x="368" y="156" fill="#00f0ff">$ whoami: jeansepo3</text>
+      <text x="368" y="168" fill="#ff2a85">&gt; vibe: 80s tokyo pop</text>
+      <text x="368" y="180" fill="#ffb800">&gt; genre: alt-rock</text>
+      <text x="368" y="192" fill="#a8ff60">$ git status: clean</text>
+      <text x="368" y="204" fill="#00f0ff">♪ plastic_love.mp3</text>
+      <text x="368" y="216" fill="#ff2a85">♪ stay_with_me.wav</text>
+      <text x="368" y="228" fill="#00f0ff">$ whoami: jeansepo3</text>
+      <text x="368" y="240" fill="#ff2a85">&gt; vibe: 80s tokyo pop</text>
+      <text x="368" y="252" fill="#ffb800">&gt; genre: alt-rock</text>
+      <text x="368" y="264" fill="#a8ff60">$ git status: clean</text>
+    </g>
+  </g>
+
+  <!-- Keyboard, Walkman, Headphones & Sunflower -->
+  <rect x="372" y="228" width="116" height="8" fill="#e6dcc8" />
+  <rect x="378" y="230" width="104" height="3" fill="#ff2a85" />
+  <rect x="276" y="220" width="32" height="16" fill="#ff2a85" />
+  <rect x="282" y="224" width="20" height="8" fill="#00f0ff" />
+  <rect x="316" y="212" width="20" height="4" fill="#ff2a85" />
+  <rect x="312" y="216" width="8" height="16" fill="#ff2a85" />
+  <rect x="332" y="216" width="8" height="16" fill="#ff2a85" />
+  <rect x="548" y="216" width="16" height="20" fill="#00c4cc" />
+  <rect x="554" y="196" width="4" height="20" fill="#52b788" />
+  <rect x="546" y="180" width="20" height="20" fill="#ffb800" />
+  <rect x="550" y="184" width="12" height="12" fill="#5c3a21" />
+
+  <!-- Potted Plant -->
+  <rect x="132" y="296" width="36" height="44" fill="#c86d51" />
+  <rect x="128" y="290" width="44" height="8" fill="#e08265" />
+  <rect x="146" y="246" width="8" height="44" fill="#40916c" />
+  <rect x="126" y="256" width="20" height="8" fill="#52b788" />
+  <rect x="154" y="266" width="22" height="8" fill="#52b788" />
+  <rect x="132" y="274" width="14" height="8" fill="#74c69d" />
+
+  <!-- Sleeping Pixel Cat on Floor Right -->
+  <rect x="628" y="324" width="36" height="16" fill="#f4a261" />
+  <rect x="620" y="316" width="16" height="16" fill="#f4a261" />
+  <rect x="620" y="312" width="4" height="4" fill="#f4a261" />
+  <rect x="632" y="312" width="4" height="4" fill="#f4a261" />
+  <rect x="664" y="328" width="12" height="6" fill="#e76f51" />
+</svg>
