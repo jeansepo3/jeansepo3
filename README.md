@@ -1,13 +1,3 @@
-<div align="center">
-
-<!-- 1. Live Automated Pixel Studio -->
-<img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
-
-<!-- 2. Clean Kawaii CRT Caption -->
-<p>
-  <sub>
-    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
-  </sub>
 </p>
 
 <!-- 3. Neon Gradient Divider -->
@@ -67,6 +57,17 @@
 | **Cloud & Zero-Touch Labs** | Hub-and-spoke Azure infra automation, Terraform IaC, and MDM provisioning | `Terraform` • `Azure` • `GitHub Actions` ☁️ |
 
 <br/>
+
+<div align="center">
+
+<!-- 1. Live Automated Pixel Studio -->
+<img src="./studio.svg" width="100%" alt="jeansepo3 80s Tokyo Pop Studio" />
+
+<!-- 2. Clean Kawaii CRT Caption -->
+<p>
+  <sub>
+    ✦ ⋆ ✩ ☁️ <code>The window shows the weather in California right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</code> 📚 ✩ ⋆ ✦ (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+  </sub>
 
 <!-- 8. Matching Neon GitHub Stats Cards -->
 <img src="https://github-readme-stats.vercel.app/api?username=jeansepo3&show_icons=true&hide_border=true&bg_color=1a0d19&title_color=ff2a85&icon_color=00f0ff&text_color=f5ebd6" height="160" alt="jeansepo3 GitHub Stats" />
